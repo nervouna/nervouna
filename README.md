@@ -6,7 +6,7 @@ I write very little of the code in these repositories. I write the issues. Each 
 
 ## Things I use every day
 
-| | |
+| App | What it does |
 | :-- | :-- |
 | **[InkFlow 墨流](https://damao.io/en/inkflow/)** | An offline pinyin input method for macOS, built on Rime. Mixed Chinese and English typing, on-device dictation, AI only if you turn it on. Ranking changes ship only when they win on my own typing logs. |
 | **[Drip 点滴记账](https://apps.apple.com/app/id6819748641)** | An expense tracker for iPhone. Two taps per entry, no account, no ads. |
