@@ -8,14 +8,14 @@ I write very little of the code in these repositories. I write the issues. Each 
 
 | App | What it does |
 | :-- | :-- |
-| **[InkFlow 墨流](https://damao.io/en/inkflow/)** | An offline pinyin input method for macOS, built on Rime. Mixed Chinese and English typing, on-device dictation, AI only if you turn it on. Ranking changes ship only when they win on my own typing logs. |
-| **[Drip 点滴记账](https://apps.apple.com/app/id6819748641)** | An expense tracker for iPhone. Two taps per entry, no account, no ads. |
-| **[Piccolo](https://piccolo.damao.io/)** | Moves, resizes and arranges windows from the keyboard. Built so I could stop paying for Raycast. |
-| **[AppFinder](https://github.com/nervouna/appfinder)** | A launcher that switches to ABC while you search, so a Chinese input method never eats your query. |
-| **[Macchiato](https://github.com/nervouna/macchiato)** | A new light and dark 4K wallpaper every day, in the colors of the 24 solar terms. |
-| **[ClickClick](https://github.com/nervouna/clickclick)** | Counts key presses on each keyboard. Never records what you type. |
-| **[DaysCounter](https://github.com/nervouna/dayscounter)** | Widgets that count down to your next all-day calendar event. |
-| **[Alfred](https://github.com/nervouna/alfred)** | My research assistant, built on the Claude Agent SDK, with its own iPhone app. |
+| <img src="assets/icons/inkflow.png" width="20" height="20" alt=""> **[InkFlow 墨流](https://damao.io/en/inkflow/)** | An offline pinyin input method for macOS, built on Rime. Mixed Chinese and English typing, on-device dictation, AI only if you turn it on. Ranking changes ship only when they win on my own typing logs. |
+| <img src="assets/icons/drip.png" width="20" height="20" alt=""> **[Drip 点滴记账](https://apps.apple.com/app/id6819748641)** | An expense tracker for iPhone. Two taps per entry, no account, no ads. |
+| <img src="assets/icons/piccolo.png" width="20" height="20" alt=""> **[Piccolo](https://piccolo.damao.io/)** | Moves, resizes and arranges windows from the keyboard. Built so I could stop paying for Raycast. |
+| <img src="assets/icons/appfinder.png" width="20" height="20" alt=""> **[AppFinder](https://github.com/nervouna/appfinder)** | A launcher that switches to ABC while you search, so a Chinese input method never eats your query. |
+| <img src="assets/icons/macchiato.png" width="20" height="20" alt=""> **[Macchiato](https://github.com/nervouna/macchiato)** | A new light and dark 4K wallpaper every day, in the colors of the 24 solar terms. |
+| <img src="assets/icons/clickclick.png" width="20" height="20" alt=""> **[ClickClick](https://github.com/nervouna/clickclick)** | Counts key presses on each keyboard. Never records what you type. |
+| <img src="assets/icons/dayscounter.png" width="20" height="20" alt=""> **[DaysCounter](https://github.com/nervouna/dayscounter)** | Widgets that count down to your next all-day calendar event. |
+| <img src="assets/icons/alfred.png" width="20" height="20" alt=""> **[Alfred](https://github.com/nervouna/alfred)** | My research assistant, built on the Claude Agent SDK, with its own iPhone app. |
 
 ## Agent tooling
 
