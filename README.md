@@ -1,6 +1,6 @@
 # Damao (大毛)
 
-I'm Xiaoyu Guan. By day I'm a product manager on the Xiaomi Pad team. After hours I make small apps for my own Mac and iPhone, and publish the ones worth sharing.
+I'm Xiaoyu Guan. By day I'm a product manager working Android tablets. After hours I make small apps for my own Mac and iPhone, and publish the ones worth sharing.
 
 I write very little of the code in these repositories. I write the issues. Each issue is a spec; coding agents, mostly Claude Code, deliver one pull request per issue; an orchestrator agent reviews it, re-runs the acceptance checks and merges. My part is deciding what to build, what to cut, and whether it holds up when I use it.
 
